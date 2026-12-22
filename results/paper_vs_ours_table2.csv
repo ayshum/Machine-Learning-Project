@@ -1,0 +1,6 @@
+,Paper,Paper,Paper,Paper,Ours,Ours,Ours,Ours,Accuracy gain,Accuracy gain
+,Acc before,Acc after,F1 before,F1 after,Acc before,Acc after,F1 before,F1 after,Paper,Ours
+SVM,94.46,94.66,95.1,95.3,94.91,94.82,95.48,95.4,0.2,-0.09
+ANN,95.5,96.2,96.0,96.6,96.66,95.96,97.01,96.37,0.7,-0.71
+RF,96.86,97.3,97.2,97.6,96.98,96.98,97.3,97.3,0.44,0.0
+DT,95.4,96.3,95.8,96.7,96.18,96.18,96.58,96.58,0.9,0.0
